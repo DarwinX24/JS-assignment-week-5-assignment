@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title>Green Environment Warriors | Join the Drive</title>
+        <meta name="description" content="Join the Environmental Empowerment Drive to save our planet.">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="style.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <header class="hero-section">
+            <div class="container">
+                <h1>Green Environment Warriors</h1>
+                <p class="tagline">Champions of the Environmental Empowerment Drive</p>
+            </div>
+        </header>
+
+        <main class="container main-layout">
+            
+            <section class="application-form-wrapper">
+                <h3>Application Form</h3>
+                <form id="applicationForm" novalidate>
+                    <div class="form-group">
+                        <label for="fullName">Full Name *</label>
+                        <input type="text" id="fullName" name="fullName" placeholder="e.g. Jane Appleseed" required>
+                        <small class="error-msg" id="nameError"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" placeholder="e.g. jane.a@example.com" required>
+                        <small class="error-msg" id="emailError"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" placeholder="e.g. +1 555 012 3456">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Preferred Contact Method *</label>
+                        <div class="radio-group">
+                            <label class="radio-label">
+                                <input type="radio" name="contactMethod" value="Email"> Email
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="contactMethod" value="Phone"> Phone
+                            </label>
+                        </div>
+                        <small class="error-msg" id="methodError"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="role">Preferred Role *</label>
+                        <select id="role" name="role" required>
+                            <option value="" disabled selected>Select a role...</option>
+                            <option value="Volunteer">Field Volunteer</option>
+                            <option value="Coordinator">Community Coordinator</option>
+                            <option value="Educator">Environmental Educator</option>
+                            <option value="Donor">Sponsor / Partner</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="motivation">Why do you want to join?</label>
+                        <textarea id="motivation" name="motivation" rows="4" placeholder="Briefly describe your motivation..."></textarea>
+                    </div>
+
+                    <div class="form-group checkbox-group">
+                        <input type="checkbox" id="terms" name="terms">
+                        <label for="terms">I accept the terms and conditions *</label>
+                    </div>
+                    <small class="error-msg" id="termsError"></small>
+
+                    <button type="submit" class="btn-submit">Submit Application</button>
+                </form>
+            </section>
+
+            <aside class="summary-wrapper">
+                <h3>Live Summary</h3>
+                <div id="summaryContent">
+                    <p><strong>Name:</strong> <span id="s-name">---</span></p>
+                    <p><strong>Email:</strong> <span id="s-email">---</span></p>
+                    <p><strong>Phone:</strong> <span id="s-phone">---</span></p>
+                    <p><strong>Contact Method:</strong> <span id="s-method">---</span></p>
+                    <p><strong>Role:</strong> <span id="s-role">---</span></p>
+                    <p><strong>Motivation:</strong> <br><em id="s-motivation">---</em></p>
+                </div>
+                
+                <div id="finalMessage" class="hidden"></div>
+            </aside>
+
+        </main>
+
+        <footer>
+            <div class="container">
+                <p>&copy; 2023 Green Environment Warriors. All rights reserved.</p>
+            </div>
+        </footer>
+        
+        <script src="script.js" async defer></script>
+    </body>
+</html>
